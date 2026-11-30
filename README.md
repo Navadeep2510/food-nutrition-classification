@@ -24,6 +24,7 @@ The project investigates data leakage caused by identical nutritional profiles a
 - [Complete Implementation](notebooks/food_classification.ipynb)
 - [Dataset](dataset/)
 - [Experimental Results](results/)
+- [Download Trained Model (ZIP)](https://github.com/Navadeep2510/food-nutrition-classification/releases/download/v1.0.0/final_food_classifier.zip)
 
 ## 4. Project Objectives
 
