@@ -1,0 +1,82 @@
+[
+  {
+    "fdc_id": 2040311,
+    "category": "Poultry, Chicken & Turkey"
+  },
+  {
+    "fdc_id": 2619162,
+    "category": "Poultry, Chicken & Turkey"
+  },
+  {
+    "fdc_id": 2447474,
+    "category": "Poultry, Chicken & Turkey"
+  },
+  {
+    "fdc_id": 2662168,
+    "category": "Poultry, Chicken & Turkey"
+  },
+  {
+    "fdc_id": 2605425,
+    "category": "Poultry, Chicken & Turkey"
+  },
+  {
+    "fdc_id": 2131161,
+    "category": "Eggs & Egg Substitutes"
+  },
+  {
+    "fdc_id": 2490930,
+    "category": "Eggs & Egg Substitutes"
+  },
+  {
+    "fdc_id": 2490929,
+    "category": "Eggs & Egg Substitutes"
+  },
+  {
+    "fdc_id": 2469094,
+    "category": "Eggs & Egg Substitutes"
+  },
+  {
+    "fdc_id": 2135188,
+    "category": "Eggs & Egg Substitutes"
+  },
+  {
+    "fdc_id": 500170,
+    "category": "Oriental, Mexican & Ethnic Sauces"
+  },
+  {
+    "fdc_id": 1458441,
+    "category": "Shellfish Unprepared/Unprocessed"
+  },
+  {
+    "fdc_id": 2270642,
+    "category": "Sushi"
+  },
+  {
+    "fdc_id": 1970898,
+    "category": "Sushi"
+  },
+  {
+    "fdc_id": 1967940,
+    "category": "Sushi"
+  },
+  {
+    "fdc_id": 2448296,
+    "category": "Sushi"
+  },
+  {
+    "fdc_id": 1967984,
+    "category": "Sushi"
+  },
+  {
+    "fdc_id": 1457216,
+    "category": "Snacks"
+  },
+  {
+    "fdc_id": 2552035,
+    "category": "Entrees, Sides & Small Meals"
+  },
+  {
+    "fdc_id": 2552034,
+    "category": "Entrees, Sides & Small Meals"
+  }
+]

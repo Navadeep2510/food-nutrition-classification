@@ -1,0 +1,6 @@
+Experiment,Accuracy,Macro_F1
+Random Split - Random Forest,0.8182,0.7422
+Group-Aware Validation - Logistic Regression,0.5667,0.3841
+Group-Aware Validation - Random Forest,0.7461,0.6784
+Group-Aware Validation - Extra Trees,0.6699,0.5997
+Final Group-Independent Test - Random Forest,0.7913098636219473,0.6694142995535374

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large trained model
+models/*.pkl
+models/*.joblib
+
+# VS Code
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
