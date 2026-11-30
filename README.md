@@ -15,7 +15,11 @@ The project investigates data leakage caused by identical nutritional profiles a
 
 ## 2. Project Demonstration
 
-**Demonstration video:** Coming soon.
+The following video demonstrates the problem statement, dataset, methodology, implementation, results, key findings, and working machine learning model.
+
+https://github.com/user-attachments/assets/223c48d9-5e24-4bc5-a725-c05d9f1985e2
+
+[Watch Full Demonstration Video](https://github.com/user-attachments/assets/223c48d9-5e24-4bc5-a725-c05d9f1985e2)
 
 ## 3. Project Documentation
 
